@@ -1,0 +1,107 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+
+:root {
+  --color-acento: #7F55B1;
+  --fuente-principal: "Montserrat", sans-serif;
+}
+
+body {
+  background: linear-gradient(#ffa4a4, #f9dfdf);
+  background-attachment: fixed;
+
+  font-family: var(--fuente-principal);
+  font-optical-sizing: auto;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.tarjeta-contenedora {
+  text-align: center;
+  background-color: #fcf9ea;
+
+  padding: 32px;
+  border-radius: 16px;
+}
+
+.controles-creacion {
+  background-color: #dcdcdc;
+border-radius: 32px;
+  display: flex;
+}
+
+.boton-crear {
+  background-color: var(--color-acento);
+  font-family: var(--fuente-principal);
+  font-size: 16px;
+  font-weight: bold;
+  color: #fcf9ea;
+
+  border: none;
+  appearance: none;
+  cursor: pointer;
+
+  padding: 16px 32px;
+  border-radius: 32px;
+
+  transition: background-color 0.2s;
+}
+
+.boton-crear:hover {
+  background-color: color-mix(in srgb, var(--color-acento) 80%, white 20%);
+}
+
+.boton-crear:active{
+    background-color: color-mix(in srgb, var(--color-acento) 80%, black 20%);
+}
+
+.input-tarea{
+  font-family: var(--fuente-principal);
+  font-weight: 500;
+  font-size: 16px;
+  appearance: none;
+  border: none;
+  border-radius: 32px;
+  background-color: transparent;
+  padding: 0 16px;
+}
+
+.lista-tareas{
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.elemento-tarea{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.tarea-titulo{
+  flex: 1;
+  text-align: left;
+}
+
+.completado{
+  text-decoration: line-through;
+}
+
+.boton-eliminar{
+  appearance: none;
+  border: none;
+  background-color:#6b0023 ;
+  font-size: 16px;
+  font-family: var(--fuente-principal);
+  font-weight: bold;
+  color: #fcf9ea;
+
+  cursor: pointer;
+  border-radius: 32px;
+  height: 32px;
+  width: 32px;
+}
